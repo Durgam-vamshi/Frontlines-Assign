@@ -1,0 +1,7 @@
+/* CompanyCard.module.css */
+.card {
+  @apply border rounded-lg p-4 shadow hover:shadow-lg transition;
+}
+.name {
+  @apply font-bold text-xl mb-2;
+}
